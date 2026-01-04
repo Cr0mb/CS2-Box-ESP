@@ -49,11 +49,11 @@ std::vector<Entity> get_entities(HANDLE hProcess, uint64_t base) {
     for (int i = 1; i <= 64; ++i) {
         uint64_t entry = 0, ctrl = 0, pawnPtr = 0, pawn = 0;
         ReadProcessMemory(hProcess, (LPCVOID)(listPtr + (8 * (i & 0x7FFF) >> 9) + 16), &entry, sizeof(entry), nullptr);
-        ReadProcessMemory(hProcess, (LPCVOID)(entry + 120 * (i & 0x1FF)), &ctrl, sizeof(ctrl), nullptr);
+        ReadProcessMemory(hProcess, (LPCVOID)(entry + 112 * (i & 0x1FF)), &ctrl, sizeof(ctrl), nullptr);
         if (!ctrl || ctrl == local) continue;
         ReadProcessMemory(hProcess, (LPCVOID)(ctrl + Offsets::m_hPlayerPawn), &pawnPtr, sizeof(pawnPtr), nullptr);
         ReadProcessMemory(hProcess, (LPCVOID)(listPtr + 8 * ((pawnPtr & 0x7FFF) >> 9) + 16), &pawn, sizeof(pawn), nullptr);
-        ReadProcessMemory(hProcess, (LPCVOID)(pawn + 120 * (pawnPtr & 0x1FF)), &pawn, sizeof(pawn), nullptr);
+        ReadProcessMemory(hProcess, (LPCVOID)(pawn + 112 * (pawnPtr & 0x1FF)), &pawn, sizeof(pawn), nullptr);
         if (!pawn) continue;
 
         Entity e{ hProcess, ctrl, pawn };

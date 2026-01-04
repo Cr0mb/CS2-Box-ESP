@@ -4,20 +4,20 @@
 
 // Keep your Offsets, Vec3, Entity structs here:
 struct Offsets {
-    static constexpr uint64_t dwEntityList = 30139936;
-    static constexpr uint64_t dwLocalPlayerController = 30474816;
-    static constexpr uint64_t dwViewMatrix = 30546432;
-    static constexpr uint64_t m_hPlayerPawn = 2300;
-    static constexpr uint64_t m_iHealth = 844;
-    static constexpr uint64_t m_iTeamNum = 1003;
-    static constexpr uint64_t m_pBoneArray = 496;
-    static constexpr uint64_t m_pGameSceneNode = 816;
-    static constexpr uint64_t m_vOldOrigin = 5552;
-    static constexpr uint64_t m_pClippingWeapon = 5664;
-    static constexpr uint64_t m_AttributeManager = 5024;
-    static constexpr uint64_t m_Item = 80;
-    static constexpr uint64_t m_iItemDefinitionIndex = 442;
-    static constexpr uint64_t m_iszPlayerName = 1768;
+    static constexpr uint64_t dwEntityList = 0x1D13CE8;
+    static constexpr uint64_t dwLocalPlayerController = 0x1E1DC18;
+    static constexpr uint64_t dwViewMatrix = 0x1E323D0;
+    static constexpr uint64_t m_hPlayerPawn = 0x8FC;
+    static constexpr uint64_t m_iHealth = 0x34C;
+    static constexpr uint64_t m_iTeamNum = 0x3EB;
+    static constexpr uint64_t m_pBoneArray = 0x210;
+    static constexpr uint64_t m_pGameSceneNode = 0x330;
+    static constexpr uint64_t m_vOldOrigin = 0x15A0;
+    static constexpr uint64_t m_pClippingWeapon = 0x3DE0;
+    static constexpr uint64_t m_AttributeManager = 0x1438;
+    static constexpr uint64_t m_Item = 0x50;
+    static constexpr uint64_t m_iItemDefinitionIndex = 0x1BA;
+    static constexpr uint64_t m_iszPlayerName = 0x6E8;
 
 };
 
